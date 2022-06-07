@@ -1,6 +1,4 @@
-# MorganDI: Dependency Injection for Unity3D
-
-## Features
+# Features
 * Supports named instances
 * 3 Lifetime Scopes
 	* **Singleton** - Only one instance is created for a service for the lifetime of the container. Service is instantiated during container initialization.
@@ -16,7 +14,7 @@
 * No dependence on Unity assemblies, allowing for testing and reuse outside of Unity3D.
 * Events wired to the service provider and service provider builder to know when services are instantiating, and when they are requested.
 
-## Example 
+# Example 
 The following example creates a service provider builder, then passes it to a container configuration method in the application bootstrap class. It stores the container as a singleton for use in the MonoBehaviours. The static class providing the DI abstracts the calls away from the actual interface so that it is simpler to call and decouples the framework from the actual application logic. The OnDestroy method in the component will clear the scene scope in preparation for the next scene load. This component should have one instance on every scene that is going to utilize dependency injection.
 
 	public class DependencyInjection : MonoBehaviour
