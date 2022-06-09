@@ -1,3 +1,5 @@
+Welcome to the MorganDI Wiki!
+
 # Features
 * Supports named instances
 * 3 Lifetime Scopes
